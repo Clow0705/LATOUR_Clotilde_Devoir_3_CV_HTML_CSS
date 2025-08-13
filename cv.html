@@ -8,37 +8,65 @@
     <link rel="stylesheet" href="./assets/css/styles.css">
 </head>
 <body>
-    <header>
-        <h1> Clotilde L.</h1>
-        <h2> Développeuse Web et Web Mobile</h2>
-        <div class="photo"><img src="./assets/images/clotilde.jpg"></div>
-
+    <div class="cv">
+<header>
+<!-- Photo -->
+      <figure>
+    <a href="#photo">
+    <img src="./assets/img/clotilde.jpg" alt="Photo de Clotilde L." id="profile-photo">
+    </a>
+    <div id="photo" class="lightbox">
+    <a href="#" class="lightbox-close"></a>
+    <img src="./assets/img/clotilde.jpg" alt="Photo CV">
+    <a href="#" class="close-btn">&times;</a>
+    </div>
+    </figure>
+<!-- Information -->
+    <div class="header-text">
+        <span>Clotilde L.</span>
+        <h1>Développeuse Web et Web Mobile</h1>
         <address>
-            <p><img src="./assets/images/courrier.png"><a href="mailto:clotildel@gmail.com">Mail</a></p>
-            <p><img src="./assets/images/maison.png"><a href="https://www.google.fr/maps/place/Rue+Tupinerie,+42600+Montbrison/@45.60642,4.0635035,272m/data=!3m1!1e3!4m6!3m5!1s0x47f4315fad1f32cf:0x36c4785fbb788328!8m2!3d45.6066279!4d4.0644268!16s%2Fg%2F1td479p9?entry=ttu&g_ep=EgoyMDI1MDgwNi4wIKXMDSoASAFQAw%3D%3D" target="_blank">Adresse</a></p>
-            <p><img src="./assets/images/telephone.png"><a href="tel:0645258595">Téléphone</a></p>
-            <p><img src="./assets/images/voiture-avant.png">Permis B</p>
+            <p><a href="mailto:clotildel@gmail.com"><img src="./assets/img/courrier.png" alt="Envoyer un mail"></a>Mail</p>
+            <p><a href="https://www.google.fr/maps/place/Rue+Tupinerie,+42600+Montbrison" target="_blank"><img src="./assets/img/maison.png" alt="Adresse"></a>Adresse</p>
+            <p><a href="tel:0648596545"><img src="./assets/img/telephone.png" alt="Telephone"></a>Téléphone</p>
+            <p><img src="./assets/img/voiture-avant.png">Permis B</p>
         </address>
-    </header>
-    <main>
-        <div class="slidebar">
+    </div>
+</header>
+<main>
+<!-- Colonne de gauche -->
+    <div class="slidebar">
         <section>
-            <h3>Compétences</h3>
+            <h2>Compétences</h2>
             <hr>
-            <p>HTML<span class="stars">★★★★☆</span></p>
-            <p>CSS<span class="stars">★★★☆☆</span></p>
-            <p>JavaScript<span class="stars">★★☆☆☆</span></p>
-            <p>PHP<span class="stars">★☆☆☆☆</span></p>
+            <div class="ligne">
+            <p><strong>HTML</strong><span class="stars">★★★★☆</span></p>
+            </div>
+            <div class="ligne">
+            <p><strong>CSS</strong><span class="stars">★★★☆☆</span></p>
+            </div>
+            <div class="ligne">
+            <p><strong>JavaScript</strong><span class="stars">★★☆☆☆</span></p>
+            </div>
+            <div class="ligne">
+            <p><strong>PHP</strong><span class="stars">★☆☆☆☆</span></p>
+            </div>
         </section>
         <section>
-            <h3>Langues</h3>
+            <h2>Langues</h2>
             <hr>
-            <p><strong>Français</strong> <span>Langue maternelle</span></p>
-            <p><strong>Anglais</strong> <span>Notions</span></p>
-            <p><strong>Espagnol</strong> <span>Notions</span></p>
+            <div class="ligne">
+            <p><strong>Français</strong>Langue maternelle</p>
+            </div>
+            <div class="ligne">
+            <p><strong>Anglais</strong>Notions</p>
+            </div>
+            <div class="ligne">
+            <p><strong>Espagnol</strong>Notions</p>
+            </div>
         </section>
         <section>
-            <h3>Qualités</h3>
+            <h2>Qualités</h2>
             <hr>
             <ul>
                 <li>Esprit d'iniative</li>
@@ -49,7 +77,7 @@
             </ul>
         </section>
         <section>
-            <h3>Centres d'intérêt</h3>
+            <h2>Centres d'intérêt</h2>
             <hr>
             <ul>
                 <li>Pilates</li>
@@ -57,76 +85,96 @@
                 <li>Plongée sous-marine</li>
             </ul>
         </section>
-        </div>
-        <div class="content">
+    </div>
+    <div class="content">
+<!-- Profil -->
         <section>
-                <h3>Profil</h3>
-                <hr>
-                <p class="indent">Actuellement en reconversion professionnelle pour devenir développeuse web et web mobile, je suis en formation au Centre Européen de Formation afin d’acquérir des compétences solides dans ce domaine dynamique et innovant. Forte d’une expérience significative dans l’entretien du patrimoine bâti, la rénovation et la construction de bâtiments publics, j’ai développé un sens aigu de la rigueur, de l’organisation et du travail en équipe. Manager d’une équipe de 30 personnes, j’ai acquis des compétences en gestion de projet, coordination d’équipes et communication, que je souhaite désormais mettre à profit dans le secteur du développement web. Passionnée par la technologie et l’innovation, je suis motivée à contribuer activement à des projets numériques ambitieux.</p>
+            <h2>Profil</h2>
+            <hr>
+            <p class="indent">Actuellement en reconversion professionnelle pour devenir développeuse web et web mobile, je suis en formation au Centre Européen de Formation afin d’acquérir des compétences solides dans ce domaine dynamique et innovant. Forte d’une expérience significative dans l’entretien du patrimoine bâti, la rénovation et la construction de bâtiments publics, j’ai développé un sens aigu de la rigueur, de l’organisation et du travail en équipe. Manager d’une équipe de 30 personnes, j’ai acquis des compétences en gestion de projet, coordination d’équipes et communication, que je souhaite désormais mettre à profit dans le secteur du développement web. Passionnée par la technologie et l’innovation, je suis motivée à contribuer activement à des projets numériques ambitieux.</p>
         </section>
-        </div>
+<!-- Formations -->
         <section>
-                <h3>Formations</h3>
-                <hr>
-        <div class="item">
-        <div>
-                <p class="bold">Formation DWWM</strong></p>
+            <h2>Formation</h2>
+            <hr>
+            <div class="ligne-droite">
+                <div class="text">
+                <p><strong>Formation DWWM</strong></p>
                 <p class="italic">Centre Européen de Formation</p>
-        </div>
-        <div class="date">2025</div>
-        </div>
-        <div class="item">
-        <div>
-                <p class="bold">BTS - Systèmes constructifs bois et habitat</p>
+                </div>
+                <span class="date">2025</span>
+            </div>
+                
+            <div class="ligne-droite">
+                <div class="text">
+                <p><strong>BTS - Systèmes constructifs bois et habitat</strong></p>
                 <p class="italic">Lycée Pierre Joël Bonté</p>
-        </div>
-        <div class="date">2013/2015</div>
-        </div>
-        <div class="item">
-        <div>
-                <p class="bold">BAC PRO - Etudes et économies de la construction</p>
+                </div>
+                <span class="date">2013/2015</span>
+            </div> 
+            <div class="ligne-droite">
+                <div class="text">
+                <p><strong>BAC PRO - Etudes et économies de la construction</strong></p>
                 <p class="italic">Lycée François Andréossy</p>
-        </div>
-        <div class="date">2010/2013</div>
-        </div>
+                </div>
+                <span class="date">2010/2013</span>
+            </div>     
         </section>
- 
-    <!-- Expérience professionnelle -->
-     <section>
-            <h3>Expérience professionnelle</h3>
-        <div class="item">
-        <div>
-            <p class="bold">Directrice Travaux, Maintenance et Entretien</p>
-            <p class="italic">Agglomération</p>
-            </div>
-            <div class="date">Février 2025</div>
-        </div>
-        <div class="item">
-            <div>
-                <p class="bold">Directrice des services techniques et de l'urbanisme</p>
-                <p class="italic"> Ville</p>
-            </div>
-            <div class="date">Septembre 2022 - Février 2025</div>
-        </div>
-        <div class="item">
-            <div>
-                <p class="bold">Responsable des services techniques et des bâtiments</p>
-                <p class="italic">Communauté de communes</p>
-            </div>
-            <div class="date">Mai 2021 - Septembre 2022</div>
-        </div>
-        <div class="item">
-            <div>
-                <p class="bold">Technicienne Patrimoine</p>
+<!-- Stage -->
+        <section>
+            <h2>Stage</h2>
+            <hr>
+            <div class="ligne-droite">
+                <div class="text">
+                <p><strong>Stage pour formation DWWM</strong></p>
+                <p class="italic">Loire Anti-nuisibles</p>
+                </div>
+                <span class="date">08/2025</span>
+            </div>         
+        </section>
+<!-- Expérience professionnelle -->
+        <section>
+            <h2>Expérience professionnelle</h2>
+            <hr>
+            <div class="ligne-droite">
+                <div class="text">
+                <p><strong>Directrice Travaux, Maintenance et Entretien</strong></p>
                 <p class="italic">Agglomération</p>
+                </div>
+                <span class="date">02/2025</span>
+            </div>  
+            <div class="ligne-droite">
+                <div class="text">
+                <p><strong>Directrice des services techniques et de l'urbanisme</strong></p>
+                <p class="italic"> Ville</p>
+                </div> 
+                <span class="date">09/2022-02/2025</span>  
             </div>
-            <div class="date">2017/2021</div>
+            <div class="ligne-droite">
+                <div class="text">
+                <p><strong>Responsable des services techniques et des bâtiments</strong></p>
+                <p class="italic">Communauté de communes</p>
+                </div>
+                <span class="date">05/2021-09/2022</span>
+            </div>    
+            <div class="ligne-droite">
+                <div class="text">
+                <p><strong>Technicienne Patrimoine</strong></p>
+                <p class="italic">Agglomération</p>
+                </div>
+                <span class="date">2017/2021</span>
+            </div> 
+        </section>
+    </div>
+</main>
+<!-- Pied de page -->
+<footer>
+        <div class="icone">
+            <a href="https://fr.linkedin.com/in/clotilde-latour-213463227?trk=public_post_feed-actor-name" target="_blank"><img src="./assets/img/linkedin.png"></a>
+            <a href="https://github.com/Clow0705" target="_blank"><img src="./assets/img/github.png"></a>
         </div>
-    </main>
-    <footer>
-        <a  href="https://fr.linkedin.com/in/clotilde-latour-213463227?trk=public_post_feed-actor-name"><img src="./assets/images/linkedin.png"></a>
-        <a href="@clotildehurtado"><imag src="./assets/images/instagram.png"></a>
-        <p><small>Mis à jour le 11/08/2025</small></p>
-    </footer>
+        <p><small>Mis à jour le 13/08/2025</small></p>
+</footer>
+    </div>
 </body>
 </html>
